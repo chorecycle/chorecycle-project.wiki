@@ -1,6 +1,6 @@
-**Version:** 0.0.1
-Bare bones version; just the essentials.
-Web app only.
+**Version:** 0.0.1\
+Bare bones version; just the essentials.\
+Web app only.\
 (In the future, an app for mobile devices may also be available.)
 
 ## Basic Elements of the App
