@@ -147,7 +147,7 @@ Web app only.\
   - The User's username is, by default, their email address.
   - (In a future version, it may be possible for a User have a username that is different from their email address.)
 - A User can create their account using their existing Google account.
-- (In a future version, it may be possible a User to create an account without using a Google account.)
+- (In a future version, it may be possible for a User to create an account without using a Google account.)
 - A User can optionally have a non-unique display name, which they can change whenever they want.
   - The User's default display name is blank.
 - A User must have an account type:
