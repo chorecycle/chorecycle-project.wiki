@@ -25,7 +25,7 @@ Web app only.\
   - If a Chore has no schedule, Users can receive points for completing it at any time.
   - If a Chore has a schedule, it can be a one-time schedule, or a recurring schedule.
     - If a Chore has a recurring schedule, it can continue to recur indefinitely, or it can have an end date.
-  - If a Chore has a schedule, it must also have a grace period. The grace period is the number of days after a due date within full points will be given for completion of the Chore. The default grace period is 0. Completing a Chore after the grace period will grant fewer points.
+  - If a Chore has a schedule, it must also have a grace period. The grace period is the number of days after a due date that full points will be given for completion of the Chore. The default grace period is 0. Completing a Chore after the grace period will grant fewer points.
   - (In a future version, it may be possible for a User to be assigned to a particular Chore, or perhaps assigned to certain occurrences in the Chore's schedule.)
 
 #### Chore Team
